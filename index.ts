@@ -59,7 +59,7 @@ async function query(provider: any, auth: any, config: any) {
       return { remaining: display === "TOKENS" ? quota : quota / unitCount * rate, unit, used: amount(user.data.used_quota) === null ? null : amount(user.data.used_quota)! / unitCount * rate };
     }
     if (type === "sub2api") {
-      const apiKey = auth?.apiKey;
+      const apiKey = auth?.auth?.apiKey;
       if (!apiKey) throw new Error("没有可用的 API Key");
       const data = await json(endpoint(base, "/v1/usage"), { Authorization: `Bearer ${apiKey}`, "User-Agent": "pi-usage/1.0" }, controller.signal);
       if (data?.isValid === false || data?.is_active === false) throw new Error(`查询失败${data.status ? `（${data.status}）` : ""}`);
