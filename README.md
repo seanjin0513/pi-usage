@@ -29,6 +29,6 @@ Providers whose ID or name contains `new-api` / `sub2api` are detected automatic
 }
 ```
 
-The balance request uses the provider's configured model endpoint. A URL ending in `/v1` is normalized before adding the balance endpoint. Sub2API uses Pi's resolved provider API key unless an optional `apiKey` is set for that provider in `usageBalances`. New API requires its console access token and user ID; these are used only for the read-only account balance query and are not used for model requests.
+The balance request uses the provider's configured model endpoint. A URL ending in `/v1` is normalized before adding the balance endpoint. Sub2API always uses Pi's resolved API key for that provider; no separate Sub2API key is needed in `usageBalances`. New API requires its console access token and user ID; these are used only for the read-only account balance query and are not used for model requests.
 
 New API balances use the site's `/api/status` currency and quota-unit settings when available (otherwise quota is treated as USD at 500,000 units per dollar). Sub2API displays the remaining value and unit returned from `/v1/usage`.
