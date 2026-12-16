@@ -4,7 +4,15 @@ Pi extension that shows the balance for the **currently selected model's provide
 
 ## Install
 
-Copy `index.ts` to `~/.pi/agent/extensions/usage/index.ts`, then restart Pi. Or load this folder from your Pi settings `extensions` list.
+Install directly from GitHub:
+
+```bash
+pi install https://github.com/seanjin0513/pi-usage
+```
+
+Restart Pi or run `/reload`, then use `/usage`.
+
+For manual installation, copy `index.ts` to `~/.pi/agent/extensions/usage/index.ts` and restart Pi.
 
 Providers whose ID or name contains `new-api` / `sub2api` are detected automatically. Otherwise choose the type in `~/.pi/agent/settings.json` under `usageBalances`, keyed by the Pi provider ID:
 
