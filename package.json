@@ -1,6 +1,6 @@
 {
   "name": "pi-usage",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "description": "Query the current Pi model provider's New API or Sub2API balance",
   "keywords": ["pi-package"],
   "pi": {
